@@ -1,28 +1,25 @@
 ---
 title: 'Curriculum Vitae'
 name: 'Rui Marques'
-subtitle: "Engineering Manager | C++ and Compiler Engineering"
+subtitle: "Engineering Manager at Canonical | Ubuntu Boot and Cryptography"
 description: 'The curriculum vitae of Rui Marques, an engineering manager and C++ compiler engineer based in Lisbon.'
 type: 'cv'
 author: "[rui@ruimarques.xyz](mailto:rui@ruimarques.xyz) | [linkedin.com/in/ruiferreiramarques](https://www.linkedin.com/in/ruiferreiramarques) | [github.com/ruifm](https://github.com/ruifm) | [ruimarques.xyz](https://ruimarques.xyz) | Lisbon, Portugal"
 ---
 
 ## Professional Summary
-Engineering Manager at Canonical, leading the bootloader team in Ubuntu Foundations. More than **8 years of experience** across compilers, static analysis, embedded systems, and computer vision. Built C++ and LLVM tools used by Microsoft, Intel, NERSC, Oak Ridge National Laboratory, and Fujitsu. Strong background in modern C++, LLVM, Linux, and performance engineering.
-
-## Technical Skills
-*   **Languages:** C++, C, Fortran, Python, Bash, SQL, Rust, Groovy, TypeScript
-*   **Compilers & Build Systems:** LLVM, Clang, Flang, MLIR, GCC, CMake, Ninja
-*   **HPC & Parallelism:** OpenMP, OpenACC, SIMD, x86-64, Arm64, WebAssembly
-*   **Libraries:** TensorFlow, OpenCV, FFmpeg, Boost
-*   **Tools:** Git, Docker, Jenkins, GitHub Actions, Linux, Neovim, Tmux
+I’m an engineering manager at Canonical, where I lead the Boot and Cryptography teams in Ubuntu Foundations. Before moving into management, I spent six years as a C++ compiler engineer working with LLVM.
 
 ## Work Experience
 
 ### **Engineering Manager** | [Canonical](https://canonical.com)
 *Remote / Lisbon, Portugal (Aug 2026 - Present)*
 
-*   Leading the bootloader team in Ubuntu Foundations.
+*   Lead the Boot and Cryptography teams in Ubuntu Foundations (8 members)
+*   Boot: grub/shim maintenance, security embargoed patching, next-gen bootloader, TPM backed Full Disk encryption on Ubuntu Server
+*   Cryptography: maintenance of openSSL/gnuTLS and other core crypto libraries. Transition to PQC, crypto-policies setup, rustls and [upki](https://discourse.ubuntu.com/t/introducing-initial-upki-support/91540)
+*   Review engineers’ work, give feedback in one-to-ones, onboarding, planning, managing an agile workflow and reporting to major stakeholders
+*   Led both teams in adopting spec-driven development with AI agentic pipelines.
 
 ### **Senior C++ Compiler Engineer** | [Codee](https://www.codee.com)
 *Remote / A Coruña, Spain (2020 - 2026)*
@@ -52,6 +49,15 @@ Engineering Manager at Canonical, leading the bootloader team in Ubuntu Foundati
 
 *   Developed MISRA C-compliant drivers for LiDAR and ultrasound sensors.
 
+## Technical Skills
+*   **Ubuntu & Linux:** Debian packaging, backports, package validation, Launchpad
+*   **Boot & Cryptography:** UEFI Secure Boot (shim, GRUB), full disk encryption, OpenSSL
+*   **Languages:** C++, C, Fortran, Python, Bash, SQL, Rust, Groovy, TypeScript
+*   **Compilers:** Static analysis, IR transformations and lowering, LLVM, Clang, Flang, MLIR, GCC
+*   **HPC & Parallelism:** OpenMP, OpenACC, SIMD, x86-64, Arm64, WebAssembly
+*   **Libraries:** TensorFlow, OpenCV, FFmpeg, Boost
+*   **Build & Development Tools:** CMake, Ninja, Git, Docker, Jenkins, GitHub Actions, Neovim, Tmux
+
 ## Education
 
 *   **M.Sc. in Theoretical Physics** (Incomplete) | [Instituto Superior Técnico](https://tecnico.ulisboa.pt)
@@ -60,6 +66,4 @@ Engineering Manager at Canonical, leading the bootloader team in Ubuntu Foundati
     *   *2012 - 2015*
 
 ## Languages
-*   **English:** Proficient
-*   **Spanish:** Proficient
-*   **Portuguese:** Native
+**English:** Proficient · **Spanish:** Proficient · **Portuguese:** Native
