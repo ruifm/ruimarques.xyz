@@ -1,14 +1,13 @@
 ---
 title: 'Rui Marques'
-description: 'I work on compilers, Linux, and open source from Lisbon.'
 ---
 
 Hi, I’m Rui. I live in Lisbon and work on the bits of software that other
 software stands on.
 
-I lead the bootloader team at Canonical. Before that, I spent six years on
-C++, LLVM, and static analysis: writing software that complains about other
-software.
+At Canonical, I lead the Boot and Cryptography teams in Ubuntu Foundations.
+Before that, I spent six years on C++, LLVM, and static analysis: writing
+software that complains about other software.
 
 ## Main links
 

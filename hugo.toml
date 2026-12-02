@@ -10,7 +10,7 @@ disableKinds = ['taxonomy', 'term']
 
 [params]
   author = 'Rui Marques'
-  description = 'I work on compilers, Linux, and open source from Lisbon.'
+  description = 'I lead Ubuntu’s Boot and Cryptography teams at Canonical. Before that, I worked on C++ compilers and static analysis.'
   email = 'rui@ruimarques.xyz'
   socialImage = '/social-card.png'
   twitter = '@ruimarquesXYZ'
